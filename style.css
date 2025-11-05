@@ -1,0 +1,19 @@
+.btn {
+            background-color:blue;
+            position: fixed;
+            border-radius: 8px;
+            right: 20px;
+            bottom: 20px;
+            color: white;
+}
+
+
+
+        .btn :hover{
+            background-color: blue;
+            color: black;
+        }
+
+
+        
+

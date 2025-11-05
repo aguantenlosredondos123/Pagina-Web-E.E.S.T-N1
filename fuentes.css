@@ -1,0 +1,8 @@
+@font-face {
+    font-family:'bbhsansbartle';
+    font-style: normal;
+    font-weight: 200;
+    font-display: swap;
+    src:local('bbhsansbartle-regular-webfont.woff') format('woff')
+    local('bbhsansbartle-regular-webfont.woff2') format('woff2')
+};
